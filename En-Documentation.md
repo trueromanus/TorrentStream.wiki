@@ -47,12 +47,12 @@ Sample answer:
     }
 ]
 ```
-**/clear all**
+**/clearall**
 The answer is empty. Removes all files and torrents available to the client.
 
 **/clearonlytorrent?path=X**
-X is the URL of the torrent file previously transferred via /online or /fulldownload.
-The answer is empty. Removes the torrent from the client, already downloaded files in the file system.
+X is the URL of the torrent file previously opened via /online or /fulldownload.
+The answer is empty. Removes the torrent from the client, already downloaded files stay in the file system.
 
 **/cleartorrentanddata?path=X**
 X is the URL of the torrent file previously transferred via /online or /fulldownload.
