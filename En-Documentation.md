@@ -39,8 +39,8 @@ Sample answer:
       "AllDownloaded": false,
       "Files": [
         {
-          "Loaded": false,
-          "Percentage of completion": 80,
+          "IsDownloaded": false,
+          "PercentComplete": 80,
           "DownloadedPath": "C:/blablabla/path/file.mp4"
         }
       ]
